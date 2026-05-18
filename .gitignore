@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# React Native
+/android/app/build/
+/android/build/
+/ios/Pods/
+/ios/build/
+*.xcworkspace
+
+# Metro / Gradle
+.metro-cache/
+.gradle/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Test / coverage
+coverage/
